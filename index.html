@@ -1,0 +1,172 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Secret Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">⚡ B&L Gallery</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">🏠 Home</a></li>
+      <li><a href="#images">Images</a></li>
+      <li><a href="#videos">Videos</a></li>
+      <li><a href="#other">Other</a></li>
+      <li><a href="#contact"> Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">☰</div>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home" class="home-section">
+    <div class="intro">
+     
+      </div>
+    </div>
+    <div class="home-container">
+  <h1 class="home-title">Bony</h1>
+  <h2 class="home-subtitle">Creative Developer & Designer</h2>
+  <a href="#gallery" class="home-btn">View My Work</a>
+   <h1>Hello, I'm <span class="highlight">Bonsa Alemu</span> 👋</h1>
+      <p>A passionate <span class="highlight">Web Developer</span> and <span class="highlight">Designer</span>.</p>
+      <div class="btn-group">
+      
+        
+</div>
+
+  </section>
+
+  <!-- Images Section -->
+  <section id="images" class="gallery-section">
+  
+     <h1 class="h11">🖼 Image Gallery</h1>
+    <div class="gallery">
+       <div class="gallery-item">
+      <img src="pic1.jpeg" alt="Beautiful Sunset" data-id="1">
+    </div>
+    <div class="gallery-item">
+      <img src="pic10.jpg" alt="Mountain View" data-id="2">
+    </div>
+    <div class="gallery-item">
+      <img src="pic11.png" alt="Ocean Waves" data-id="3">
+    </div>
+    <div class="gallery-item">
+      <img src="pic12.jpg" alt="City Lights" data-id="4">
+    </div>
+    <div class="gallery-item">
+      <img src="pic2.png" alt="City Lights" data-id="4">
+    </div>
+    <div class="gallery-item">
+      <img src="pic3.jpg" alt="City Lights" data-id="4">
+    </div>
+    <div class="gallery-item">
+      <img src="pic4.png" alt="City Lights" data-id="4">
+    </div>
+    <div class="gallery-item">
+      <img src="pic5.jpeg" alt="City Lights" data-id="4">
+    </div>
+    <div class="gallery-item">
+      <img src="pic6.jpeg" alt="City Lights" data-id="4">
+    </div>
+    <div class="gallery-item">
+      <img src="pic7.jpg" alt="City Lights" data-id="4">
+    </div>
+    <div class="gallery-item">
+      <img src="pic8.jpeg" alt="City Lights" data-id="4">
+    </div>
+    <div class="gallery-item">
+      <img src="pic9.png" alt="City Lights" data-id="4">
+    </div>
+    <div class="gallery-item">
+      <img src="pic10.jpg" alt="City Lights" data-id="4">
+    </div>
+    <div class="gallery-item">
+      <img src="pic13.jpg" alt="City Lights" data-id="4">
+    </div>
+    <div class="gallery-item">
+      <img src="pic14.jpg" alt="City Lights" data-id="4">
+    </div>
+    <div class="gallery-item">
+      <img src="pic15.png" alt="City Lights" data-id="4">
+    </div>
+    <div class="gallery-item">
+      <img src="pic16.jpeg" alt="City Lights" data-id="4">
+    </div>
+    </div>
+  </section>
+
+  <!-- Videos Section -->
+  <section id="videos" class="gallery-section">
+   <h1>🎥 Video Gallery</h1>
+    <div class="gallery">
+      <div class="gallery-item">
+        <video controls>
+          <source src="video/v1.mp4" type="video/mp4">
+        </video>
+      </div>
+       <div class="gallery-item">
+        <video controls>
+          <source src="video/v3.mp4" type="video/mp4">
+        </video>
+        
+      </div>
+       <div class="gallery-item">
+        <video controls>
+          <source src="video/v4.mp4" type="video/mp4">
+        </video>
+      </div>
+       <div class="gallery-item">
+        <video controls>
+          <source src="video/v5.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="gallery-item">
+        <video controls>
+          <source src="video/v2.mp4" type="video/mp4">
+        </video>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Other Section -->
+  <section id="other" class="gallery-section">
+    <h1>📂 Other Files</h1>
+    <div class="other-list">
+      <a href="docs/file1.pdf" target="_blank">📄 File 1 (PDF)</a>
+      <a href="docs/file2.docx" target="_blank">📄 File 2 (DOCX)</a>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-content" id="lightbox-img">
+    <div class="caption" id="caption"></div>
+    <button id="shareBtn">📩 Copy Share Link</button>
+  </div>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section">
+    <h1>📞 Contact Me</h1>
+    <p>Email: <a href="mailto:youremail@gmail.com">youremail@gmail.com</a></p>
+    <p>Telegram: <a href="https://t.me/yourusername" target="_blank">@yourusername</a></p>
+  </section>
+
+  <footer>
+    <p>Made with ❤️ by Bonsa Alemu</p>
+    <a href="#home" class="back-to-top">⬆ Back to Top</a>
+  </footer>
+<!-- Background Particles -->
+<canvas id="bg-particles"></canvas>
+<script src="particle.js" defer></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
